@@ -6,20 +6,20 @@ Terraform module to create the query log config for a Route53 Zone.
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 0.13 |
 | <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.0 |
 
 ## Providers
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.0 |
 
 ## Resources
 
 | Name | Type |
-|------|------|
+| ---- | ---- |
 | [aws_caller_identity.current](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/caller_identity) | data source |
 | [aws_iam_policy_document.cloudwatch](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_policy_document) | data source |
 | [aws_iam_policy_document.cloudwatch_assume_role](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/iam_policy_document) | data source |
@@ -33,7 +33,7 @@ Terraform module to create the query log config for a Route53 Zone.
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_query_log_bucket"></a> [query\_log\_bucket](#input\_query\_log\_bucket) | Sets the destination bucket for Route53 Query Logs delivered by Kinesis Firehose | `string` | n/a | yes |
 | <a name="input_zone_id"></a> [zone\_id](#input\_zone\_id) | ID of the Route53 zone to configure for query logging | `string` | n/a | yes |
 | <a name="input_iam_role_arn_cloudwatch"></a> [iam\_role\_arn\_cloudwatch](#input\_iam\_role\_arn\_cloudwatch) | IAM Role ARN for Cloudwatch service permissions | `string` | `null` | no |

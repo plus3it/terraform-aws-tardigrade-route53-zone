@@ -35,7 +35,7 @@ make mockstack/clean
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 0.15 |
 | <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.0 |
 
@@ -50,7 +50,7 @@ No resources.
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_name"></a> [name](#input\_name) | Name of the zone | `string` | n/a | yes |
 | <a name="input_create_route53_delegation"></a> [create\_route53\_delegation](#input\_create\_route53\_delegation) | Controls whether to create Route53 delegation records in the `ns_zone_id`. Provider `aws.ns` is used to create the records | `bool` | `false` | no |
 | <a name="input_create_route53_query_log"></a> [create\_route53\_query\_log](#input\_create\_route53\_query\_log) | Controls whether to create a Route53 query log configuration | `bool` | `false` | no |
@@ -68,7 +68,7 @@ No resources.
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_dnssec"></a> [dnssec](#output\_dnssec) | DNSSEC configuration and status |
 | <a name="output_id"></a> [id](#output\_id) | ID of the Route53 zone |
 | <a name="output_name"></a> [name](#output\_name) | Name of the Route53 zone |
